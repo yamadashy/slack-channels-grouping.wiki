@@ -1,5 +1,3 @@
-# Privacy Policy
-
 Slack Channels Grouping does not collect any data.
 
 In the future, Slack Channels Grouping may add the ability to save user settings on your device, but that data will not be sent to the server.
