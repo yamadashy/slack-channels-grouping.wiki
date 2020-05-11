@@ -1,1 +1,3 @@
-Welcome to the slack-channels-grouping wiki!
+# Slack Channels Grouping
+
+- [Privacy-Policy](Privacy-Policy)
