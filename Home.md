@@ -1,3 +1,3 @@
 # Slack Channels Grouping
 
-- [Privacy-Policy](Privacy-Policy)
+- [Privacy Policy](Privacy-Policy)
